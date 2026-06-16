@@ -1,0 +1,18 @@
+import type { Metadata } from 'next';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: 'AMC Complaint Management System | North Central Railway',
+  description: 'Annual Maintenance Contract Complaint Management System — DRM Office, Agra Division, North Central Railway',
+  robots: 'noindex, nofollow',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body style={{ fontFamily: 'system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif' }}>
+        {children}
+      </body>
+    </html>
+  );
+}
